@@ -1,0 +1,42 @@
+<section class="resource-slide">
+
+  <div class="eyebrow">REST-GRUNDLAGEN · 03</div>
+
+  <h1>Ressourcen in REST<span class="blue">.</span></h1>
+  <p class="subtitle">
+    Welche Daten können über eine API angesprochen werden?
+  </p>
+
+  <div class="resource-intro">
+    <strong>Ressourcen</strong> sind Daten oder Objekte, auf die über eine
+    API zugegriffen wird. Jede Ressource wird über eine eindeutige
+    <strong>URI</strong> identifiziert.
+  </div>
+
+  <div class="resource-grid">
+
+    <div class="resource-card">
+      <span class="resource-label">ALLE UMFRAGEN</span>
+      <h2>/polls</h2>
+      <p>Ruft alle verfügbaren Umfragen vom Server ab.</p>
+      <div class="resource-example">
+        <strong>Beispiel</strong>
+        <span>GET /polls</span>
+        <p>Die App lädt eine Liste aller verfügbaren Umfragen.</p>
+      </div>
+    </div>
+
+    <div class="resource-card">
+      <span class="resource-label">EINZELNE UMFRAGE</span>
+      <h2>/polls/42</h2>
+      <p>Ruft eine bestimmte Umfrage anhand ihrer ID ab.</p>
+      <div class="resource-example">
+        <strong>Beispiel</strong>
+        <span>GET /polls/42</span>
+        <p>Die App lädt gezielt die Umfrage mit der ID 42.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>

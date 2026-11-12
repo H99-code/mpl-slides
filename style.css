@@ -1,0 +1,2001 @@
+
+/* =====================================
+   GLOBAL
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", Arial, sans-serif;
+  background: #F5F5F7;
+  color: #1D1D1F;
+}
+
+#slide-container {
+  position: relative;
+  width: min(92vw, 1280px);
+  aspect-ratio: 16 / 9;
+  margin: 4vh auto;
+  padding: 8%;
+  background: #FFFFFF;
+  border-radius: 4px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.045);
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.eyebrow {
+  color: #0071E3;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 2.5px;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: clamp(58px, 7vw, 96px);
+  letter-spacing: -5px;
+  line-height: 1.02;
+  margin: 0;
+  font-weight: 750;
+  color: #1D1D1F;
+}
+
+h1 span {
+  color: #0071E3;
+}
+
+h2 {
+  color: #1D1D1F;
+}
+
+.subtitle {
+  font-size: 23px;
+  line-height: 1.45;
+  color: #6E6E73;
+  margin-top: 22px;
+}
+
+.title-line {
+  width: 48px;
+  height: 3px;
+  background: #0071E3;
+  margin: 30px 0;
+}
+
+.meta {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.meta span {
+  padding: 0;
+  border: none;
+  color: #6E6E73;
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  font-weight: 600;
+}
+
+.slide-number {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: #A1A1A6;
+  font-size: 12px;
+}
+
+/* =====================================
+   TITELFOLIE
+===================================== */
+
+.title-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* =====================================
+   KONTAKTE
+===================================== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.contact-grid > div {
+  padding: 0;
+  background: transparent;
+  border-top: 2px solid #D2D2D7;
+  border-radius: 0;
+  padding-top: 18px;
+}
+
+.contact-grid h2 {
+  font-size: 21px;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+.contact-grid p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6E6E73;
+}
+
+/* =====================================
+   ROADMAP
+===================================== */
+
+.roadmap-slide h1 {
+  font-size: 48px;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.roadmap-slide .subtitle {
+  font-size: 18px;
+  margin: 10px 0 25px;
+}
+
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 22px;
+}
+
+.roadmap-item {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 0;
+  background: transparent;
+  border-radius: 0;
+  border-left: none;
+  border-bottom: 1px solid #E5E5EA;
+}
+
+.roadmap-item .time {
+  color: #0071E3;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.roadmap-item h2 {
+  font-size: 17px;
+  margin: 0 0 4px;
+  font-weight: 650;
+}
+
+.roadmap-item p {
+  font-size: 13px;
+  color: #6E6E73;
+  margin: 0;
+}
+
+/* =====================================
+   LEISTUNGSNACHWEISE
+===================================== */
+
+.assessment-slide h1,
+.worksheet-slide h1 {
+  font-size: 43px;
+  letter-spacing: -2px;
+}
+
+.assessment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.assessment-card {
+  background: transparent;
+  padding: 20px 0;
+  border-radius: 0;
+  border-top: 2px solid #D2D2D7;
+}
+
+.assessment-card .points {
+  font-size: 58px;
+  font-weight: 700;
+  letter-spacing: -3px;
+  color: #1D1D1F;
+}
+
+.assessment-card h2 {
+  font-size: 19px;
+  margin: 12px 0 5px;
+  font-weight: 650;
+}
+
+.assessment-card p {
+  color: #6E6E73;
+  margin: 0;
+  font-size: 14px;
+}
+
+.assessment-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  padding: 17px 0;
+  background: transparent;
+  border-top: 1px solid #D2D2D7;
+  border-radius: 0;
+  color: #1D1D1F;
+}
+
+.worksheet-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 28px;
+}
+
+.worksheet-block {
+  padding: 18px 0;
+  background: transparent;
+  border-bottom: 1px solid #E5E5EA;
+}
+
+.worksheet-block h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+  font-weight: 650;
+}
+
+.worksheet-block p {
+  color: #6E6E73;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.worksheet-block.highlight {
+  border-left: none;
+}
+
+.worksheet-note {
+  padding: 16px 0;
+  background: transparent;
+  border-left: none;
+  color: #0071E3;
+  line-height: 1.5;
+}
+
+.homework-hint {
+  margin-top: 18px;
+  color: #6E6E73;
+  font-size: 14px;
+}
+
+/* =====================================
+   INHALTE
+===================================== */
+
+.contents-slide h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.contents-slide .subtitle {
+  font-size: 18px;
+  margin: 10px 0 25px;
+}
+
+.contents-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 20px;
+}
+
+.contents-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  background: transparent;
+  border-bottom: 1px solid #E5E5EA;
+  border-radius: 0;
+}
+
+.contents-item span {
+  color: #0071E3;
+  font-size: 13px;
+  font-weight: 700;
+  min-width: 25px;
+}
+
+.contents-item p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #424245;
+}
+
+/* =====================================
+   REST GRUNDLAGEN
+===================================== */
+
+.concept-slide h1 {
+  font-size: 46px;
+  margin: 0;
+}
+
+.concept-slide .subtitle {
+  font-size: 18px;
+  margin: 10px 0 28px;
+  color: #6E6E73;
+}
+
+.cs-diagram {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: center;
+  gap: 20px;
+  margin: 35px 0;
+}
+
+.cs-node {
+  text-align: center;
+  padding: 25px 15px;
+  background: #F5F5F7;
+  border-radius: 10px;
+}
+
+.cs-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  border-radius: 12px;
+  background: #E8F2FC;
+  color: #0071E3;
+  font-weight: 700;
+}
+
+.server-icon {
+  background: #E8F2FC;
+}
+
+.cs-node h2 {
+  margin-bottom: 5px;
+  font-size: 19px;
+}
+
+.cs-node p {
+  font-size: 14px;
+  color: #6E6E73;
+}
+
+.cs-communication {
+  text-align: center;
+}
+
+.cs-arrow {
+  padding: 12px 5px;
+  color: #0071E3;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.response {
+  color: #6E6E73;
+}
+
+.example-box {
+  padding: 16px 0;
+  background: transparent;
+  border-left: none;
+  border-top: 1px solid #D2D2D7;
+  border-radius: 0;
+  color: #424245;
+  line-height: 1.5;
+}
+
+.definition-box {
+  padding: 22px 0;
+  background: transparent;
+  border-bottom: 1px solid #D2D2D7;
+  border-radius: 0;
+  margin-bottom: 20px;
+}
+
+.definition-label,
+.resource-label {
+  color: #0071E3;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.definition-box h2 {
+  font-size: 27px;
+  margin-bottom: 0;
+}
+
+.concept-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+.concept-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  background: transparent;
+  border-bottom: 1px solid #E5E5EA;
+}
+
+.concept-item span {
+  color: #0071E3;
+  font-weight: 700;
+}
+
+.concept-item p {
+  margin: 0;
+  font-size: 15px;
+  color: #424245;
+}
+
+.resource-definition {
+  padding: 18px 0;
+  background: transparent;
+  border-bottom: 1px solid #D2D2D7;
+  border-radius: 0;
+  color: #424245;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.resource-examples {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.resource-card {
+  padding: 20px 0;
+  background: transparent;
+  border-top: 2px solid #D2D2D7;
+  border-radius: 0;
+}
+
+.resource-card code {
+  display: block;
+  margin: 18px 0 12px;
+  font-size: 25px;
+  font-weight: 700;
+  color: #0071E3;
+}
+
+.resource-card p {
+  font-size: 14px;
+  color: #6E6E73;
+}
+
+/* =====================================
+   HTTP-METHODEN
+===================================== */
+
+.method-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 25px;
+}
+
+.method-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  background: transparent;
+  border-bottom: 1px solid #E5E5EA;
+  border-radius: 0;
+}
+
+.method {
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.get {
+  background: #E5F4EA;
+  color: #24834B;
+}
+
+.post {
+  background: #E8F2FC;
+  color: #0071E3;
+}
+
+.put {
+  background: #FFF3DC;
+  color: #A56A00;
+}
+
+.delete {
+  background: #FCE8E8;
+  color: #C03939;
+}
+
+.method-row strong {
+  color: #1D1D1F;
+  font-size: 15px;
+}
+
+.method-row p {
+  color: #6E6E73;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =====================================
+   HTTP-STATUSCODES
+===================================== */
+
+.status-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 25px 0;
+}
+
+.status-row {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  background: transparent;
+  border-bottom: 1px solid #E5E5EA;
+  border-radius: 0;
+}
+
+.status-code {
+  text-align: center;
+  padding: 9px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.status-code.success {
+  background: #E5F4EA;
+  color: #24834B;
+}
+
+.status-code.client-error {
+  background: #FFF3DC;
+  color: #A56A00;
+}
+
+.status-code.server-error {
+  background: #FCE8E8;
+  color: #C03939;
+}
+
+.status-row h2 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+
+.status-row p {
+  color: #6E6E73;
+  font-size: 14px;
+  margin: 0;
+}
+
+.status-slide:last-child .status-list {
+  gap: 0;
+}
+
+.status-slide:last-child .status-row {
+  padding: 10px 0;
+}
+
+/* =====================================
+   TASK FOLIEN
+===================================== */
+
+.task-slide h1 {
+  font-size: 43px;
+  letter-spacing: -2px;
+}
+
+.task-slide .subtitle {
+  font-size: 18px;
+  margin: 10px 0 22px;
+}
+
+.task-intro {
+  padding: 16px 0;
+  background: transparent;
+  border-bottom: 1px solid #D2D2D7;
+  border-radius: 0;
+  color: #424245;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.task-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.task-card {
+  padding: 20px 0;
+  background: transparent;
+  border-top: 2px solid #D2D2D7;
+  border-radius: 0;
+}
+
+.task-card h2 {
+  color: #1D1D1F;
+  font-size: 20px;
+  margin: 16px 0 10px;
+}
+
+.task-card code {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #E8F2FC;
+  border-radius: 5px;
+  color: #0071E3;
+  font-size: 16px;
+}
+
+.task-card p {
+  color: #6E6E73;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.task-hint {
+  margin-top: 22px;
+  padding: 15px 0;
+  background: transparent;
+  border-left: none;
+  border-top: 1px solid #D2D2D7;
+  border-radius: 0;
+  color: #424245;
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   REVEAL.JS â€“ EINHEITLICHES MAC-STUDIO-THEME
+   Gemeinsame Typografie, AbstÃ¤nde, Farben und Komponenten
+   ========================================================= */
+
+:root {
+  --bg: #F7F5F8;
+  --panel: #EFEDF2;
+  --panel-soft: #F3F1F5;
+  --ink: #1D1B20;
+  --muted: #77747D;
+  --line: #DCD9E1;
+  --blue: #0878F9;
+  --green: #24834B;
+  --amber: #A56A16;
+  --red: #C74460;
+}
+
+html,
+body {
+  background: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  color: var(--ink);
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+.reveal {
+  background: #FFFFFF;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 28px;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal .slides section {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 5.5% 7%;
+  background: var(--bg);
+  border: 0;
+  border-radius: 28px;
+  box-shadow: none;
+  overflow: hidden;
+  text-align: left;
+}
+
+/* Einheitliche Ãœberschriften */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  margin-top: 0;
+  color: var(--ink);
+  font-family: inherit;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  text-transform: none;
+  text-shadow: none;
+}
+
+.reveal h1 {
+  font-size: 52px;
+  margin-bottom: 14px;
+}
+
+.reveal h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.reveal h3 {
+  font-size: 21px;
+}
+
+.reveal p,
+.reveal li {
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.reveal strong {
+  color: var(--ink);
+}
+
+.reveal code {
+  color: var(--blue);
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+/* Eyebrow / Abschnittslabel */
+.reveal .eyebrow,
+.reveal .definition-label,
+.reveal .resource-label {
+  display: block;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+}
+
+/* Untertitel */
+.reveal .subtitle {
+  color: var(--muted);
+  font-size: 25px;
+  line-height: 1.35;
+  margin: 10px 0 30px;
+}
+
+/* Blauer Akzent */
+.reveal h1 span,
+.reveal a {
+  color: var(--blue);
+}
+
+/* Titelfolie */
+.reveal .slides section.title-slide {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.reveal .slides section.title-slide h1 {
+  font-size: 88px;
+  margin: 0;
+}
+
+.reveal .slides section.title-slide .subtitle {
+  font-size: 29px;
+  max-width: 900px;
+  margin-top: 22px;
+}
+
+.reveal .title-line {
+  width: 60px;
+  height: 3px;
+  margin: 32px 0;
+  background: var(--blue);
+}
+
+.reveal .meta {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.reveal .meta span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 1.5px;
+}
+
+/* Einheitliche Karten und weiche FlÃ¤chen */
+.reveal .contact-grid > div,
+.reveal .assessment-card,
+.reveal .cs-node,
+.reveal .resource-card,
+.reveal .task-card {
+  padding: 22px;
+  background: var(--panel);
+  border: 0;
+  border-radius: 18px;
+}
+
+.reveal .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.reveal .contact-grid h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.reveal .contact-grid p {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+/* Roadmap â€“ beide Folien identisch */
+.reveal .roadmap-slide h1 {
+  font-size: 56px;
+}
+
+.reveal .roadmap-slide .subtitle {
+  font-size: 25px;
+  margin: 10px 0 30px;
+}
+
+.reveal .roadmap-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+}
+
+.reveal .roadmap-item {
+  display: grid;
+  grid-template-columns: 175px minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  padding: 18px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.reveal .roadmap-item .time {
+  color: var(--blue);
+  font-size: 21px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.reveal .roadmap-item h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+
+.reveal .roadmap-item p {
+  font-size: 19px;
+  margin: 0;
+}
+
+/* Leistungsnachweise */
+.reveal .assessment-slide h1 {
+  font-size: 52px;
+}
+
+.reveal .assessment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.reveal .assessment-card {
+  padding: 24px;
+}
+
+.reveal .assessment-card h2 {
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.reveal .assessment-card .points {
+  font-size: 64px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -3px;
+  background: linear-gradient(100deg, #F07855, #E94E9B, #9A55E8, #0878F9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.reveal .assessment-card p {
+  font-size: 17px;
+  margin: 8px 0 0;
+}
+
+.reveal .assessment-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+  padding: 20px 24px;
+  background: var(--panel);
+  border: 0;
+  border-radius: 18px;
+  font-size: 25px;
+}
+
+/* Worksheet / Test */
+.reveal .worksheet-slide h1 {
+  font-size: 52px;
+}
+
+.reveal .worksheet-content {
+  display: flex;
+  flex-direction: column;
+  margin-top: 26px;
+  gap: 0;
+}
+
+.reveal .worksheet-block {
+  padding: 17px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reveal .worksheet-block h2 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.reveal .worksheet-block p {
+  font-size: 19px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.reveal .worksheet-note {
+  margin-top: 16px;
+  padding: 18px 22px;
+  background: var(--panel);
+  border: 0;
+  border-radius: 18px;
+  color: var(--blue);
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+.reveal .homework-hint {
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+/* InhaltsÃ¼bersicht */
+.reveal .contents-slide h1,
+.reveal .concept-slide h1,
+.reveal .task-slide h1 {
+  font-size: 52px;
+}
+
+.reveal .contents-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+}
+
+.reveal .contents-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+
+.reveal .contents-item span {
+  min-width: 30px;
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.reveal .contents-item p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 19px;
+}
+
+/* REST-Grundlagen */
+.reveal .concept-slide .subtitle {
+  font-size: 23px;
+}
+
+.reveal .cs-diagram {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.reveal .cs-node {
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 22px;
+}
+
+.reveal .cs-icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin: 0 auto 12px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #DCEBFF, #E9DDFB);
+  color: var(--blue);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.reveal .server-icon {
+  background: linear-gradient(135deg, #E9DDFB, #F9DDEC);
+}
+
+.reveal .cs-node h2 {
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.reveal .cs-node p {
+  font-size: 18px;
+  margin: 0;
+}
+
+.reveal .cs-communication {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.reveal .cs-arrow {
+  color: var(--blue);
+  font-size: 19px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.reveal .cs-arrow.response {
+  color: var(--muted);
+}
+
+.reveal .example-box,
+.reveal .definition-box,
+.reveal .resource-definition,
+.reveal .task-intro,
+.reveal .task-hint {
+  padding: 18px 22px;
+  background: var(--panel);
+  border: 0;
+  border-radius: 18px;
+  color: var(--ink);
+  font-size: 21px;
+  line-height: 1.45;
+}
+
+.reveal .example-box {
+  margin-top: 24px;
+}
+
+.reveal .definition-box {
+  margin-bottom: 18px;
+}
+
+.reveal .definition-box h2 {
+  font-size: 28px;
+  margin: 8px 0 0;
+}
+
+.reveal .concept-list {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.reveal .concept-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.reveal .concept-item span {
+  color: var(--blue);
+  font-weight: 750;
+}
+
+.reveal .concept-item p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 19px;
+}
+
+.reveal .resource-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.reveal .resource-card code {
+  display: block;
+  margin: 14px 0 8px;
+  font-size: 26px;
+  font-weight: 750;
+  color: var(--blue);
+}
+
+.reveal .resource-card p {
+  font-size: 17px;
+}
+
+/* HTTP-Methoden */
+.reveal .method-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 22px;
+}
+
+.reveal .method-row {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reveal .method {
+  display: inline-block;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.reveal .get {
+  background: #E5F4EA;
+  color: var(--green);
+}
+
+.reveal .post {
+  background: #E2EDFF;
+  color: var(--blue);
+}
+
+.reveal .put {
+  background: #FFF0DC;
+  color: var(--amber);
+}
+
+.reveal .delete {
+  background: #FBE5EA;
+  color: var(--red);
+}
+
+.reveal .method-row strong {
+  font-size: 18px;
+}
+
+.reveal .method-row p {
+  margin: 0;
+  font-size: 17px;
+}
+
+/* HTTP-Statuscodes */
+.reveal .status-list {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 0;
+}
+
+.reveal .status-row {
+  display: grid;
+  grid-template-columns: 85px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  padding: 12px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reveal .status-code {
+  padding: 9px;
+  border-radius: 9px;
+  text-align: center;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.reveal .status-code.success {
+  background: #E5F4EA;
+  color: var(--green);
+}
+
+.reveal .status-code.client-error {
+  background: #FFF0DC;
+  color: var(--amber);
+}
+
+.reveal .status-code.server-error {
+  background: #FBE5EA;
+  color: var(--red);
+}
+
+.reveal .status-row h2 {
+  font-size: 19px;
+  margin: 0 0 4px;
+}
+
+.reveal .status-row p {
+  font-size: 17px;
+  margin: 0;
+}
+
+/* Aufgabenfolien */
+.reveal .task-slide .subtitle {
+  font-size: 23px;
+}
+
+.reveal .task-intro {
+  margin-bottom: 22px;
+  font-size: 19px;
+}
+
+.reveal .task-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.reveal .task-card h2 {
+  font-size: 23px;
+  margin: 14px 0 10px;
+}
+
+.reveal .task-card code {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #E2EDFF;
+  border-radius: 8px;
+  font-size: 17px;
+}
+
+.reveal .task-card p {
+  font-size: 17px;
+  line-height: 1.45;
+  margin-top: 12px;
+}
+
+.reveal .task-hint {
+  margin-top: 20px;
+  font-size: 17px;
+}
+
+/* Reveal.js Navigation */
+.reveal .controls {
+  color: var(--blue);
+}
+
+.reveal .progress {
+  height: 4px;
+  color: var(--blue);
+}
+
+.reveal .slide-number {
+  color: var(--muted);
+  background: transparent;
+  font-size: 13px;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 900px) {
+  .reveal .slides section {
+    padding: 5% 6%;
+    border-radius: 20px;
+  }
+
+  .reveal h1,
+  .reveal .roadmap-slide h1,
+  .reveal .assessment-slide h1,
+  .reveal .worksheet-slide h1,
+  .reveal .contents-slide h1,
+  .reveal .concept-slide h1,
+  .reveal .task-slide h1 {
+    font-size: 40px;
+  }
+
+  .reveal .subtitle {
+    font-size: 20px;
+  }
+
+  .reveal .roadmap-item {
+    grid-template-columns: 135px minmax(0, 1fr);
+    gap: 16px;
+    padding: 13px 0;
+  }
+
+  .reveal .roadmap-item .time {
+    font-size: 17px;
+  }
+
+  .reveal .roadmap-item h2 {
+    font-size: 19px;
+  }
+
+  .reveal .roadmap-item p,
+  .reveal .worksheet-block p {
+    font-size: 16px;
+  }
+
+  .reveal .cs-diagram {
+    grid-template-columns: minmax(0, 1fr) minmax(120px, 0.8fr) minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .reveal .cs-node {
+    min-height: 160px;
+    padding: 14px;
+  }
+
+  .reveal .cs-arrow {
+    font-size: 15px;
+  }
+
+  .reveal .example-box {
+    font-size: 18px;
+  }
+
+  .reveal .contact-grid,
+  .reveal .assessment-grid,
+  .reveal .task-grid {
+    gap: 14px;
+  }
+}
+.rest-definition {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 35px 0 45px;
+  font-size: 22px;
+}
+
+.rest-definition span {
+  color: #0071E3;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.rest-definition strong {
+  font-weight: 650;
+}
+
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.concept-grid .concept-item {
+  display: block;
+  padding: 20px 0;
+  border-top: 2px solid #D2D2D7;
+  border-bottom: none;
+}
+
+.concept-grid .concept-item span {
+  color: #0071E3;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.concept-grid .concept-item h2 {
+  font-size: 24px;
+  margin: 18px 0 10px;
+}
+
+.concept-grid .concept-item p {
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.rest-example {
+  border-top: 1px solid #D2D2D7;
+  padding-top: 22px;
+  font-size: 21px;
+}
+.hhn-logo {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  width: 145px;
+  height: auto;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* TITELFOLIE – EXTRA GROSS */
+
+.reveal .slides section.title-slide .eyebrow {
+  font-size: 26px !important;
+  margin-bottom: 55px !important;
+}
+
+.reveal .slides section.title-slide h1 {
+  font-size: 190px !important;
+  letter-spacing: -10px !important;
+  line-height: 1 !important;
+}
+
+.reveal .slides section.title-slide .subtitle {
+  font-size: 48px !important;
+  max-width: 1400px !important;
+  margin-top: 40px !important;
+  line-height: 1.3 !important;
+}
+
+.reveal .slides section.title-slide .title-line {
+  width: 110px !important;
+  height: 6px !important;
+  margin: 55px 0 !important;
+}
+
+.reveal .slides section.title-slide .meta span {
+  font-size: 24px !important;
+}
+
+
+/* ÜBER UNS – EXTRA GROSS */
+
+.reveal .slides section:has(.contact-grid) h1 {
+  font-size: 100px;
+  letter-spacing: -5px;
+  margin-bottom: 25px;
+}
+
+.reveal .slides section:has(.contact-grid) .subtitle {
+  font-size: 42px;
+  margin: 25px 0 40px;
+}
+
+.reveal .contact-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 65px;
+}
+
+.reveal .contact-grid > div {
+  padding: 45px !important;
+  min-height: 310px;
+}
+
+.reveal .contact-grid h2 {
+  font-size: 42px !important;
+  margin-bottom: 30px;
+}
+
+.reveal .contact-grid p {
+  font-size: 30px !important;
+  line-height: 1.6;
+}
+
+/* ROADMAP – ausgewogene Größen */
+
+.reveal .roadmap-slide h1 {
+  font-size: 76px !important;
+  letter-spacing: -3px;
+}
+
+.reveal .roadmap-slide .subtitle {
+  font-size: 32px !important;
+  margin-bottom: 35px;
+}
+
+.reveal .roadmap-item {
+  padding: 19px 0 !important;
+}
+
+.reveal .roadmap-item h2 {
+  font-size: 29px !important;
+  margin-bottom: 10px;
+}
+
+.reveal .roadmap-item p {
+  font-size: 23px !important;
+  line-height: 1.35;
+}
+
+.reveal .roadmap-item .time,
+.reveal .roadmap-item > span {
+  font-size: 26px !important;
+}
+/* WORKSHEET & TEST */
+
+.reveal .worksheet-slide h1 {
+  font-size: 76px !important;
+  margin-bottom: 15px;
+}
+
+.reveal .worksheet-slide .subtitle {
+  font-size: 32px !important;
+  margin-bottom: 55px;
+}
+
+.reveal .worksheet-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  margin-top: 35px;
+}
+
+.reveal .worksheet-block {
+  background: #eeedf1;
+  border-radius: 24px;
+  padding: 40px !important;
+  min-height: 330px;
+  text-align: left;
+  border: none;
+}
+
+.reveal .worksheet-block.highlight {
+  background: #e8eef8;
+}
+
+.reveal .worksheet-block .block-number {
+  display: block;
+  color: #087cff;
+  font-size: 30px !important;
+  font-weight: 750;
+  margin-bottom: 35px;
+}
+
+.reveal .worksheet-block h2 {
+  font-size: 44px !important;
+  margin: 0 0 30px;
+}
+
+.reveal .worksheet-block p,
+.reveal .worksheet-block ul,
+.reveal .worksheet-block li {
+  font-size: 30px !important;
+  line-height: 1.45 !important;
+}
+
+.reveal .worksheet-block p {
+  margin-bottom: 18px;
+}
+
+.reveal .worksheet-block ul {
+  margin: 0;
+  padding-left: 38px;
+}
+
+.reveal .worksheet-block li {
+  margin-bottom: 28px;
+}
+
+.reveal .homework-hint {
+  margin-top: 35px;
+  padding: 25px 30px;
+  border-top: 2px solid #d8d7dd;
+  font-size: 30px !important;
+  text-align: left;
+}
+/* INHALTSÜBERSICHT – DEUTLICH GRÖSSER */
+
+.reveal .slides section:has(.contents-item) h1 {
+  font-size: 76px !important;
+  margin-bottom: 20px;
+}
+
+.reveal .slides section:has(.contents-item) .subtitle {
+  font-size: 34px !important;
+  margin-bottom: 45px;
+}
+
+.reveal .contents-item {
+  padding: 17px 0 !important;
+}
+
+.reveal .contents-item span {
+  font-size: 28px !important;
+  font-weight: 750;
+}
+
+.reveal .contents-item p {
+  font-size: 30px !important;
+  line-height: 1.4 !important;
+}
+/* CLIENT-SERVER – GRÖSSERE DARSTELLUNG */
+
+.reveal .slides section:has(.cs-diagram) h1 {
+  font-size: 76px !important;
+}
+
+.reveal .slides section:has(.cs-diagram) .subtitle {
+  font-size: 34px !important;
+  margin-bottom: 45px;
+}
+
+.reveal .cs-node {
+  padding: 35px !important;
+  min-height: 230px;
+}
+
+.reveal .cs-icon {
+  font-size: 34px !important;
+  padding: 22px !important;
+}
+
+.reveal .cs-node h2 {
+  font-size: 38px !important;
+}
+
+.reveal .cs-node p {
+  font-size: 27px !important;
+  line-height: 1.4;
+}
+
+.reveal .cs-communication {
+  font-size: 30px !important;
+}
+
+.reveal .cs-example {
+  font-size: 30px !important;
+  padding: 28px !important;
+}
+/* REST-DEFINITION – GRÖSSERE DARSTELLUNG */
+
+.reveal .concept-slide h1 {
+  font-size: 76px !important;
+}
+
+.reveal .concept-slide .subtitle {
+  font-size: 34px !important;
+  margin-bottom: 40px;
+}
+
+.reveal .definition-box {
+  padding: 30px !important;
+  margin-bottom: 40px;
+}
+
+.reveal .definition-label {
+  font-size: 30px !important;
+}
+
+.reveal .definition-box h2 {
+  font-size: 42px !important;
+}
+
+.reveal .concept-list {
+  gap: 30px;
+}
+
+.reveal .concept-item {
+  padding: 25px 0 !important;
+}
+
+.reveal .concept-item span {
+  font-size: 28px !important;
+}
+
+.reveal .concept-item h2 {
+  font-size: 34px !important;
+}
+
+.reveal .concept-item p {
+  font-size: 29px !important;
+  line-height: 1.4;
+}
+
+.reveal .example-box {
+  font-size: 30px !important;
+  padding: 28px !important;
+}
+
+/* Ressourcen-Folie – ausgewogene Größen */
+
+.reveal .resource-slide {
+  text-align: left;
+  padding: 20px 0;
+}
+
+.reveal .resource-slide h1 {
+  font-size: 64px !important;
+  margin-bottom: 14px;
+}
+
+.reveal .resource-slide .subtitle {
+  font-size: 29px !important;
+  margin-bottom: 35px;
+}
+
+.reveal .resource-intro {
+  background: #eeedf1;
+  border-radius: 22px;
+  padding: 25px 32px;
+  font-size: 26px;
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+
+.reveal .resource-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.reveal .resource-card {
+  background: #eeedf1;
+  border-radius: 22px;
+  padding: 30px;
+  min-height: 300px;
+}
+
+.reveal .resource-label {
+  display: block;
+  color: #087cff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.reveal .resource-card h2 {
+  color: #087cff;
+  font-size: 40px !important;
+  margin-bottom: 18px;
+}
+
+.reveal .resource-card > p {
+  font-size: 25px !important;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.reveal .resource-example {
+  border-top: 2px solid #d5d3da;
+  padding-top: 18px;
+  font-size: 23px;
+}
+
+.reveal .resource-example span {
+  display: block;
+  color: #087cff;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.reveal .resource-example p {
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.reveal .resource-slide .blue {
+  color: #087cff;
+}
+/* HTTP-Methoden – größere Darstellung */
+
+.reveal .method-row {
+  min-height: 105px;
+  padding: 25px 0 !important;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.reveal .method-row p {
+  font-size: 29px !important;
+  line-height: 1.4 !important;
+  margin: 0 !important;
+}
+
+.reveal .method-row strong {
+  font-size: 30px !important;
+  font-weight: 750;
+}
+
+.reveal .method-row span {
+  font-size: 28px !important;
+}
+
+.reveal .method-row .method-badge {
+  min-width: 115px;
+  padding: 16px 20px;
+  font-size: 26px !important;
+  text-align: center;
+}
+/* HTTP-Statuscodes – Folie 12 */
+
+.reveal .status-list .status-row {
+  min-height: 105px;
+  padding: 18px 0 !important;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.reveal .status-list .status-code {
+  min-width: 100px;
+  padding: 15px 18px;
+  font-size: 28px !important;
+  text-align: center;
+}
+
+.reveal .status-list .status-row h2 {
+  font-size: 30px !important;
+  margin-bottom: 7px !important;
+}
+
+.reveal .status-list .status-row p {
+  font-size: 26px !important;
+  line-height: 1.4 !important;
+  margin: 0 !important;
+}
+
+.reveal .status-example {
+  padding: 30px !important;
+  font-size: 30px !important;
+  line-height: 1.5 !important;
+}
+
+
+/* HTTP-Fehlercodes – Folie 13 etwas kompakter */
+
+.reveal .status-slide .status-row {
+  min-height: 90px;
+  padding: 14px 0 !important;
+  gap: 24px;
+}
+
+.reveal .status-slide .status-code {
+  min-width: 90px;
+  padding: 13px 16px;
+  font-size: 26px !important;
+}
+
+.reveal .status-slide .status-row h2 {
+  font-size: 28px !important;
+  margin-bottom: 6px !important;
+}
+
+.reveal .status-slide .status-row p {
+  font-size: 24px !important;
+  line-height: 1.35 !important;
+}
+
+/* TASK 1 – Postman: Inhalte vergrößern */
+
+.reveal .task-slide .task-intro {
+  font-size: 27px !important;
+  line-height: 1.45;
+  padding: 22px 28px !important;
+  margin: 30px 0 !important;
+}
+
+.reveal .task-slide .task-grid {
+  gap: 28px;
+}
+
+.reveal .task-slide .task-card {
+  padding: 32px !important;
+  min-height: 340px;
+}
+
+.reveal .task-slide .method {
+  font-size: 25px !important;
+  padding: 12px 18px !important;
+}
+
+.reveal .task-slide .task-card h2 {
+  font-size: 34px !important;
+  margin: 22px 0 18px !important;
+}
+
+.reveal .task-slide .task-card code {
+  font-size: 27px !important;
+  padding: 10px 16px !important;
+}
+
+.reveal .task-slide .task-card p {
+  font-size: 25px !important;
+  line-height: 1.5 !important;
+  margin-top: 20px !important;
+}
+
+.reveal .task-slide .task-hint {
+  font-size: 25px !important;
+  line-height: 1.5 !important;
+  padding: 22px 28px !important;
+  margin-top: 25px !important;
+}
+
+.reveal .task-slide .task-hint strong {
+  font-size: 27px !important;
+}
