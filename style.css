@@ -1999,3 +1999,45 @@ body {
 .reveal .task-slide .task-hint strong {
   font-size: 27px !important;
 }
+
+
+/* Unified Block 1 visual system */
+.reveal .slides > section {background:#f7f8fa!important; border-radius:24px!important; padding:65px 100px!important; color:#20242c!important; box-sizing:border-box;}
+.reveal .slides > section:not(.title-slide) h1 {font-size:76px!important;line-height:1.08!important;letter-spacing:-3px!important;margin:0 0 16px!important;color:#20242c!important;}
+.reveal .slides > section .eyebrow {font-size:20px!important;letter-spacing:2.5px!important;color:#0878f9!important;margin:0 0 24px!important;font-weight:750!important;}
+.reveal .slides > section:not(.title-slide) .subtitle {font-size:32px!important;line-height:1.3!important;margin:0 0 32px!important;color:#596273!important;}
+.reveal .slides > section h2 {font-size:32px!important;line-height:1.2!important;letter-spacing:-.6px!important;color:#20242c!important;margin:0 0 12px!important;}
+.reveal .slides > section p,.reveal .slides > section li {font-size:26px!important;line-height:1.4!important;color:#596273!important;}
+.reveal .slides > section .contact-grid > div,.reveal .slides > section .assessment-card,.reveal .slides > section .worksheet-block,.reveal .slides > section .cs-node,.reveal .slides > section .resource-card,.reveal .slides > section .task-card,.reveal .slides > section .concept-grid .concept-item {background:#fff!important;border:1px solid #dfe4ec!important;border-radius:20px!important;padding:28px!important;min-height:0!important;box-shadow:none!important;}
+.reveal .slides > section .roadmap-item,.reveal .slides > section .contents-item,.reveal .slides > section .method-row,.reveal .slides > section .status-list .status-row {border-bottom:1px solid #dfe4ec!important;padding:14px 0!important;min-height:0!important;}
+.reveal .slides > section .status-list .status-row h2 {font-size:28px!important;margin:0 0 4px!important;}
+.reveal .slides > section .status-list .status-row p {font-size:25px!important;margin:0!important;}
+.reveal .slides > section .method-row {display:grid!important;grid-template-columns:145px 1fr 1fr!important;gap:25px!important;}
+.reveal .slides > section .method-row strong {font-size:28px!important;}
+.reveal .slides > section .method,.reveal .slides > section .status-code {font-size:24px!important;border-radius:9px!important;padding:10px 15px!important;}
+.reveal .slides > section .assessment-card .points {background:none!important;color:#0878f9!important;}
+.reveal .slides > section .assessment-total,.reveal .slides > section .resource-intro,.reveal .slides > section .task-intro,.reveal .slides > section .task-hint,.reveal .slides > section .cs-example,.reveal .slides > section .rest-example,.reveal .slides > section .status-example,.reveal .slides > section .homework-hint {background:#eaf2ff!important;border:0!important;border-radius:14px!important;padding:18px 24px!important;font-size:26px!important;line-height:1.35!important;margin:22px 0!important;}
+.reveal .slides > section .contact-grid,.reveal .slides > section .worksheet-content,.reveal .slides > section .task-grid,.reveal .slides > section .resource-grid,.reveal .slides > section .concept-grid {gap:24px!important;margin-top:24px!important;}
+.reveal .slides > section .worksheet-block li {margin-bottom:12px!important;}
+.reveal .slides > section .task-card p {margin:14px 0 0!important;}
+.reveal .slides > section .slide-number {position:absolute!important;bottom:25px!important;right:35px!important;font-size:19px!important;color:#596273!important;}
+.reveal .slide-number:not(section .slide-number){display:none!important;}
+.reveal .slides > section.title-slide h1 {font-size:150px!important;}
+.reveal .slides > section.title-slide .subtitle {font-size:40px!important;}
+.reveal .slides > section.title-slide .title-line {margin:30px 0!important;}
+
+
+
+.reveal .slides > section {height:900px!important; width:1600px!important; padding:65px 100px!important; background:#f7f8fa!important; text-align:left!important;}
+.reveal .slides > section:not(.title-slide) {justify-content:flex-start!important;}
+.reveal .slides > section .cs-diagram {grid-template-columns:minmax(0,1fr) 260px minmax(0,1fr)!important;align-items:stretch!important;gap:32px!important;margin:38px 0!important;}
+.reveal .slides > section .cs-node {display:grid!important;grid-template-rows:96px 42px 78px;align-content:center!important;justify-items:center!important;align-items:center!important;min-height:300px!important;padding:30px!important;box-sizing:border-box!important;}
+.reveal .slides > section .cs-icon {display:grid!important;place-items:center!important;width:82px!important;height:82px!important;padding:0!important;margin:0!important;box-sizing:border-box!important;font-size:30px!important;line-height:1!important;background:#e4efff!important;border-radius:20px!important;}
+.reveal .slides > section .cs-node h2,.reveal .slides > section .cs-node p {margin:0!important;text-align:center!important;}
+.reveal .slides > section .cs-node p {align-self:start!important;}
+.reveal .slides > section .cs-communication {gap:24px!important;}
+.reveal .slides > section .cs-arrow {width:100%;font-size:23px!important;line-height:1.2!important;padding:0!important;display:flex;flex-direction:column;align-items:center;gap:8px;}
+.reveal .slides > section .cs-arrow svg {width:100%;height:20px;display:block;}
+.reveal .slides > section .example-box {background:#eaf2ff!important;border:0!important;border-radius:14px!important;padding:18px 24px!important;font-size:26px!important;line-height:1.35!important;margin:22px 0!important;}
+.reveal .slides > section .assessment-grid,.reveal .slides > section .contact-grid,.reveal .slides > section .resource-grid,.reveal .slides > section .task-grid,.reveal .slides > section .concept-grid,.reveal .slides > section .worksheet-content {align-items:stretch!important;}
+.reveal .slides > section .slide-number {bottom:25px!important;right:35px!important;}
